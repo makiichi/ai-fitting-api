@@ -1,0 +1,8 @@
+{
+  "name": "ai-fitting-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "replicate": "^0.30.0"
+  }
+}
